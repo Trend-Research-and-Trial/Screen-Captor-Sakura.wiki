@@ -1,2 +1,2 @@
 Welcome to the Screen-Captor-Sakura wiki!
-- exeの作成方法
+- [exeファイルの作成方法](https://github.com/Trend-Research-and-Trial/Screen-Captor-Sakura/wiki/exe%E3%83%95%E3%82%A1%E3%82%A4%E3%83%AB%E3%81%AE%E4%BD%9C%E6%88%90%E6%96%B9%E6%B3%95)
